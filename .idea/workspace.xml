@@ -4,7 +4,12 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="76506e00-d99f-4317-97cd-2871a2477ce5" name="Changes" comment="expresiones regulares" />
+    <list default="true" id="76506e00-d99f-4317-97cd-2871a2477ce5" name="Changes" comment="expresiones regulares">
+      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_23_11_26,_13_15_[Changes]/shelved.patch" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_23_11_26__13_15__Changes_.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Clases/Segundo Trimestre/listas.py" beforeDir="false" afterPath="$PROJECT_DIR$/Clases/Segundo Trimestre/listas.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -31,31 +36,31 @@
     &quot;assignee&quot;: &quot;josemariamv&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "git@github.com:josemariamv/FundamentosDeProgramacion.git",
-    "accountId": "e484806a-dbb2-4782-b0ad-73297a9841a6"
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;git@github.com:josemariamv/FundamentosDeProgramacion.git&quot;,
+    &quot;accountId&quot;: &quot;e484806a-dbb2-4782-b0ad-73297a9841a6&quot;
   }
-}]]></component>
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.034491096747122" />
-      <entry key="MS500" value="1.7438685854831983" />
-      <entry key="S2" value="3.2502678639983587" />
-      <entry key="S5" value="4.471082397545528" />
-      <entry key="S10" value="5.132291547715276" />
-      <entry key="S30" value="5.687912339733388" />
-      <entry key="S60" value="6.408573198785583" />
-      <entry key="M2" value="14.499635934652886" />
-      <entry key="M5" value="65.48092147552194" />
-      <entry key="M10" value="135.66295026757112" />
-      <entry key="M15" value="179.70513637293647" />
-      <entry key="M30" value="245.3905949877777" />
-      <entry key="H1" value="291.17185718270457" />
-      <entry key="H2" value="318.67012997525023" />
-      <entry key="H4" value="333.81392535342127" />
-      <entry key="D1" value="347.2259988450707" />
-      <entry key="W1" value="349.60179096982586" />
+      <entry key="MS100" value="1.0848414595676843" />
+      <entry key="MS500" value="1.9466647001777988" />
+      <entry key="S2" value="4.689419103017391" />
+      <entry key="S5" value="6.970927284603126" />
+      <entry key="S10" value="8.252919512202372" />
+      <entry key="S30" value="9.358257220662422" />
+      <entry key="S60" value="10.226174202002476" />
+      <entry key="M2" value="18.318577548154018" />
+      <entry key="M5" value="69.18225117192445" />
+      <entry key="M10" value="139.35771127515108" />
+      <entry key="M15" value="183.43638930664042" />
+      <entry key="M30" value="249.20754892525352" />
+      <entry key="H1" value="295.06336957920075" />
+      <entry key="H2" value="322.610790928285" />
+      <entry key="H4" value="337.7828527525488" />
+      <entry key="D1" value="351.22061296774723" />
+      <entry key="W1" value="353.6010163176826" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -77,23 +82,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.06542791960027479" />
-      <entry key="MS500" value="1.0583264054954176" />
-      <entry key="S2" value="2.7770439024504516" />
-      <entry key="S5" value="4.198153701337104" />
-      <entry key="S10" value="4.975167361247023" />
-      <entry key="S30" value="5.630034128312449" />
-      <entry key="S60" value="6.378084161982536" />
-      <entry key="M2" value="14.47994654517916" />
-      <entry key="M5" value="65.465251277159" />
-      <entry key="M10" value="135.6488851247617" />
-      <entry key="M15" value="179.69190443550056" />
-      <entry key="M30" value="245.37997781007604" />
-      <entry key="H1" value="291.1647620576698" />
-      <entry key="H2" value="318.6659745399843" />
-      <entry key="H4" value="333.81166960280973" />
-      <entry key="D1" value="347.2255956050124" />
-      <entry key="W1" value="349.601732660087" />
+      <entry key="MS100" value="0.9798595964160643" />
+      <entry key="MS500" value="1.8583222578388294" />
+      <entry key="S2" value="4.420603267287008" />
+      <entry key="S5" value="6.748301318926209" />
+      <entry key="S10" value="8.107932747846696" />
+      <entry key="S30" value="9.300234868947786" />
+      <entry key="S60" value="10.195003028782928" />
+      <entry key="M2" value="18.2984239975613" />
+      <entry key="M5" value="69.16637641205243" />
+      <entry key="M10" value="139.34354009930573" />
+      <entry key="M15" value="183.4230854041447" />
+      <entry key="M30" value="249.1968938075906" />
+      <entry key="H1" value="295.05625417471157" />
+      <entry key="H2" value="322.60662480764887" />
+      <entry key="H4" value="337.78059148303674" />
+      <entry key="D1" value="351.22020877923893" />
+      <entry key="W1" value="353.60095787168933" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -141,7 +146,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351" />
+        <option value="bundled-python-sdk-bd0420dd69d0-f23a76ab2c22-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.8311.194" />
       </set>
     </attachedChunks>
   </component>
