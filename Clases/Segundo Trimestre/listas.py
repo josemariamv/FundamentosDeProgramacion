@@ -88,6 +88,10 @@ print(elemento)
 elemento = vector3.pop(-1)
 print(vector3)
 print(elemento)
+# sin argumentos también extrae el último
+elemento = vector3.pop()
+print(vector3)
+print(elemento)
 # Esto provoca una excepcion ya que el elemento en la posicion 50 no existe
 # vector3.pop(50)
 
@@ -218,14 +222,14 @@ print(lista1)
 # Cuidado con las listas. Al asignar no se hace una copia diferente
 listaOriginal = [1,2,3]
 listaCopiada = listaOriginal
-listaCopiada.pop()
+listaCopiada.clear()
 print(listaCopiada)
 print(listaOriginal)
 
 #Si quiero tener una copia uso el metodo copy
 listaOriginal2 = [1,2,3]
 listaCopiada2 = listaOriginal2.copy()
-listaCopiada2.pop()
+listaCopiada2.clear()
 print(listaOriginal2)
 
 
