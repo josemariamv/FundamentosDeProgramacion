@@ -13,10 +13,6 @@ vector4 = [5, 3.5, "Antonio", "ASIR", False]
 vector5 = list([5, 3.5, "Antonio", "ASIR", False])
 vector6 = ["María", 5, [2, "ASIR", False], 56, "Calle del Pez, 5"]
 
-# Si necesitamos una matriz podemos hacer una lista de listas
-matriz = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
-print(matriz[1][2])
-
 # mostrándolas en consola
 print(vector3)
 print(vector5)
@@ -25,6 +21,14 @@ print(vector6)
 # puedo modificar directamente cualquier elemento
 vector6[0] = "María Dolores"
 print(vector6)
+
+# o recuperarlo:
+print(vector6[0])
+
+# Si necesitamos una matriz podemos hacer una lista de listas
+matriz = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+# y acceder a cualquiera de sus elementos con un doble índice:
+print(matriz[1][2])
 
 # Añade un elemento al final de la lista
 vector4.append("Calle del Suspiro Verde, 3")
@@ -57,8 +61,8 @@ print(elemento)
 # vector3.pop(50)
 
 # Elimina el elemento del argumento si existe
-vector3.remove("María Dolores")
-print(vector3)
+vector6.remove("María Dolores")
+print(vector6)
 
 # Elimina el elemento si existe. No es posicion.
 # Al usar remove si hay mas de un elemento solo elimina el primero
@@ -70,15 +74,11 @@ print(vector3)
 # Otra forma de comprobar si un elemento está o no en la lista
 # No obtenemos directamente la posicion (podemos preguntar después)
 # pero tampoco provoca excepciones si no está
-if 7 in vector10:
+if 7 in vector3:
     print("Está en la lista")
 
-if 33 not in vector10:
+if 33 not in vector3:
     print("No está en la lista")
-
-# Devuelve cuantas veces aparece el elelento del argumento
-print(vector10.count(1))
-print(vector10.count(3))
 
 # devuelve la posición en la que se encuentra el elemento del argumento
 # si hay mas de uno devuelve la posición del primero
@@ -86,6 +86,10 @@ vector10 = [6, 7, 1, 4, 2, 4, 5, 6, 1, 1, 2, 8]
 print(vector10.index(1))
 # Si no está en la lista da error
 # print(vector10.index(3))
+
+# Devuelve cuantas veces aparece el elelento del argumento
+print(vector10.count(1))
+print(vector10.count(3))
 
 # recorriendo listas.
 #Sin obtener la posición
