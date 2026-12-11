@@ -52,6 +52,10 @@ print(aleatorios)
 secuencia = [i for i in range(1,11)]
 print(secuencia)
 
+# o todos los pares entre el 2 y el 100
+pares = [i for i in range(2,101,2)]
+print(pares)
+
 
 # Añade un elemento al final de la lista
 vector4.append("Calle del Suspiro Verde, 3")
@@ -173,7 +177,7 @@ print(listaConvertida)
 listaConvertida = listaConvertida.replace(', ', '-')
 print(listaConvertida)
 
-# Con join convertimos la cadena en una lista pero añadiendo un separador
+# Con join convertimos la lista en una cadena pero añadiendo un separador
 # entre los elementos de la misma
 alumnos= ["Pedro", "Ana", "María"]
 alumnos = ", ". join(alumnos)
@@ -215,6 +219,7 @@ print(lista1)
 listaOriginal = [1,2,3]
 listaCopiada = listaOriginal
 listaCopiada.pop()
+print(listaCopiada)
 print(listaOriginal)
 
 #Si quiero tener una copia uso el metodo copy
