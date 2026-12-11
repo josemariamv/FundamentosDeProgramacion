@@ -13,6 +13,10 @@ vector4 = [5, 3.5, "Antonio", "ASIR", False]
 vector5 = list([5, 3.5, "Antonio", "ASIR", False])
 vector6 = ["María", 5, [2, "ASIR", False], 56, "Calle del Pez, 5"]
 
+# Si necesitamos una matriz podemos hacer una lista de listas
+matriz = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+print(matriz[1][2])
+
 # mostrándolas en consola
 print(vector3)
 print(vector5)
@@ -104,6 +108,14 @@ for i in range(len(vector4)-1, -1, -1):
 # for i in range(len(vector4)+1):
 #    print(i, "-", vector4[i])
 
+# Podemos usar la sintaxis del emparedado con las listas
+vector11 = [1, 2, 3, 4, 5, 6, 7, 8]
+print(vector11[3])
+print(vector11[3:6])
+print(vector11[:3])
+print(vector11[:6])
+print(vector11[::-1])
+
 # Concatenando el contenido de dos listas
 vector3 = vector3 + vector6
 print(vector3)
@@ -174,23 +186,6 @@ alumnos= ["Pedro", "Ana", "María"]
 alumnos = ", ". join(alumnos)
 print(alumnos)
 
-# Podemos usar la sintaxis del emparedado con las listas
-vector11 = [1, 2, 3, 4, 5, 6, 7, 8]
-print(vector11[3])
-print(vector11[3:6])
-print(vector11[:3])
-print(vector11[:6])
-print(vector11[::-1])
-
-# Si necesitamos una matriz podemos hacer una lista de listas
-matriz = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
-print(matriz[1][2])
-
-#Podemos asignar a n variables los elementos de una lista de n elementos
-profesor = ["José María", "Morales Vázquez", 57]
-nombre, apellidos, edad = profesor
-print(apellidos, ",", nombre, "-", edad, "años")
-
 # Random y listas
 alumnos = ["María", "Pepe", "Juan", "Antonio"]
 #elige un elemento al azar
@@ -205,6 +200,11 @@ print(alumnos)
 lista1 = ["Ana", "Pedro", "María"]
 lista1.reverse()
 print(lista1)
+
+#Podemos asignar a n variables los elementos de una lista de n elementos
+profesor = ["José María", "Morales Vázquez", 57]
+nombre, apellidos, edad = profesor
+print(apellidos, ",", nombre, "-", edad, "años")
 
 # de esta forma tan original llenamos una lista con 5 números aleatorios entre el 1 y el 6
 aleatorios = [random.randint(1,6) for _ in range(5)]
