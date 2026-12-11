@@ -3,7 +3,7 @@ import random
 # Listas: secuencia de datos ordenada y mutable
 # Admiten elementos duplicados
 # Heterogenea: podemos mezclar datos de cualquier tipo
-# Lo mas parecido a un vector o a un array
+# Lo mas parecido a un vector o a un array que tenemos en python
 
 # creando listas
 vector = []

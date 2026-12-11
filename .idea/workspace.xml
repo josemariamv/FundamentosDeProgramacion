@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="76506e00-d99f-4317-97cd-2871a2477ce5" name="Changes" comment="expresiones regulares">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Clases/Segundo Trimestre/listas.py" beforeDir="false" afterPath="$PROJECT_DIR$/Clases/Segundo Trimestre/listas.py" afterDir="false" />
-    </list>
+    <list default="true" id="76506e00-d99f-4317-97cd-2871a2477ce5" name="Changes" comment="expresiones regulares" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -34,31 +31,31 @@
     &quot;assignee&quot;: &quot;josemariamv&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;git@github.com:josemariamv/FundamentosDeProgramacion.git&quot;,
-    &quot;accountId&quot;: &quot;1ab88c0c-43e6-4432-b95e-483e39da8aaa&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "git@github.com:josemariamv/FundamentosDeProgramacion.git",
+    "accountId": "e484806a-dbb2-4782-b0ad-73297a9841a6"
   }
-}</component>
+}]]></component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000002380886532" />
-      <entry key="S2" value="1.0254875446404161" />
-      <entry key="S5" value="1.6580293720081563" />
-      <entry key="S10" value="3.8175897690118537" />
-      <entry key="S30" value="9.096467429216736" />
-      <entry key="S60" value="11.652572140258517" />
-      <entry key="M2" value="13.450760943544724" />
-      <entry key="M5" value="15.974228868332425" />
-      <entry key="M10" value="29.503889799345703" />
-      <entry key="M15" value="54.708807506185224" />
-      <entry key="M30" value="130.40088352053334" />
-      <entry key="H1" value="216.0974823267964" />
-      <entry key="H2" value="282.01401539527484" />
-      <entry key="H4" value="323.1504471399187" />
-      <entry key="D1" value="362.51197943349104" />
-      <entry key="W1" value="369.77419622350925" />
+      <entry key="MS100" value="1.034491096747122" />
+      <entry key="MS500" value="1.7438685854831983" />
+      <entry key="S2" value="3.2502678639983587" />
+      <entry key="S5" value="4.471082397545528" />
+      <entry key="S10" value="5.132291547715276" />
+      <entry key="S30" value="5.687912339733388" />
+      <entry key="S60" value="6.408573198785583" />
+      <entry key="M2" value="14.499635934652886" />
+      <entry key="M5" value="65.48092147552194" />
+      <entry key="M10" value="135.66295026757112" />
+      <entry key="M15" value="179.70513637293647" />
+      <entry key="M30" value="245.3905949877777" />
+      <entry key="H1" value="291.17185718270457" />
+      <entry key="H2" value="318.67012997525023" />
+      <entry key="H4" value="333.81392535342127" />
+      <entry key="D1" value="347.2259988450707" />
+      <entry key="W1" value="349.60179096982586" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -80,23 +77,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.002859542374893799" />
-      <entry key="MS500" value="0.3099270398148617" />
-      <entry key="S2" value="0.7678985698445074" />
-      <entry key="S5" value="1.5301022327537384" />
-      <entry key="S10" value="3.7383629069561786" />
-      <entry key="S30" value="9.061866298280853" />
-      <entry key="S60" value="11.633573037749601" />
-      <entry key="M2" value="13.440686060266637" />
-      <entry key="M5" value="15.969731745502036" />
-      <entry key="M10" value="29.499931631058487" />
-      <entry key="M15" value="54.70395927867955" />
-      <entry key="M30" value="130.3946234850198" />
-      <entry key="H1" value="216.09181845015493" />
-      <entry key="H2" value="282.01010922131604" />
-      <entry key="H4" value="323.1481404967282" />
-      <entry key="D1" value="362.51153664457877" />
-      <entry key="W1" value="369.77413140185223" />
+      <entry key="MS100" value="0.06542791960027479" />
+      <entry key="MS500" value="1.0583264054954176" />
+      <entry key="S2" value="2.7770439024504516" />
+      <entry key="S5" value="4.198153701337104" />
+      <entry key="S10" value="4.975167361247023" />
+      <entry key="S30" value="5.630034128312449" />
+      <entry key="S60" value="6.378084161982536" />
+      <entry key="M2" value="14.47994654517916" />
+      <entry key="M5" value="65.465251277159" />
+      <entry key="M10" value="135.6488851247617" />
+      <entry key="M15" value="179.69190443550056" />
+      <entry key="M30" value="245.37997781007604" />
+      <entry key="H1" value="291.1647620576698" />
+      <entry key="H2" value="318.6659745399843" />
+      <entry key="H4" value="333.81166960280973" />
+      <entry key="D1" value="347.2255956050124" />
+      <entry key="W1" value="349.601732660087" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -108,32 +105,31 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.conversiones.executor": "Run",
-    "Python.expresiones regulares.executor": "Run",
-    "Python.fstrings.executor": "Run",
-    "Python.listas.executor": "Run",
-    "Python.pruebas.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "master",
-    "junie.onboarding.icon.badge.shown": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.conversiones.executor&quot;: &quot;Run&quot;,
+    &quot;Python.expresiones regulares.executor&quot;: &quot;Run&quot;,
+    &quot;Python.fstrings.executor&quot;: &quot;Run&quot;,
+    &quot;Python.pruebas.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/Ejercicios" />
@@ -145,7 +141,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-bd0420dd69d0-f23a76ab2c22-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.8311.194" />
+        <option value="bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351" />
       </set>
     </attachedChunks>
   </component>
