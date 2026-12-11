@@ -22,52 +22,9 @@ print(vector6)
 vector6[0] = "María Dolores"
 print(vector6)
 
-# recorriendo listas.
-#Sin obtener la posición
-for elemento in vector3:
-    print(elemento)
-
-# Con la posición del elemento
-for i in range(len(vector4)):
-    print(i, "-", vector4[i])
-
-# Y otra forma mas con la posición del elemento
-for index, valor in enumerate(vector4):
-    print(index, valor)
-
-
-# Al igual que con las cadenas, usar range es mas versatil y permite recorridos al revés
-for i in range(len(vector4)-1, -1, -1):
-    print(i, " - ", vector4[i])
-
-# esto provoca una excepción por fuera de rango
-# for i in range(len(vector4)+1):
-#    print(i, "-", vector4[i])
-
-# de esta forma tan original llenamos una lista con 5 números aleatorios entre el 1 y el 6
-aleatorios = [random.randint(1,6) for _ in range(5)]
-print(aleatorios)
-
-# o los 10 primeros números naturales
-secuencia = [i for i in range(1,11)]
-print(secuencia)
-
-# o todos los pares entre el 2 y el 100
-pares = [i for i in range(2,101,2)]
-print(pares)
-
-
 # Añade un elemento al final de la lista
 vector4.append("Calle del Suspiro Verde, 3")
 print(vector4)
-
-# Concatenando el contenido de dos listas
-vector3 = vector3 + vector6
-print(vector3)
-
-# equivalente a:
-# vector3.extend(vector6)
-# print(vector3)
 
 # Inserta un elemento delante de la posición 2
 vector3.insert(2, "777")
@@ -104,6 +61,35 @@ vector3.remove(5)
 print(vector3)
 # Esto provoca una excepción porque el elemento no existe
 #vector3.remove("Paquita la del barrio")
+
+# recorriendo listas.
+#Sin obtener la posición
+for elemento in vector3:
+    print(elemento)
+
+# Con la posición del elemento
+for i in range(len(vector4)):
+    print(i, "-", vector4[i])
+
+# Y otra forma mas con la posición del elemento
+for index, valor in enumerate(vector4):
+    print(index, valor)
+
+# Al igual que con las cadenas, usar range es mas versatil y permite recorridos al revés
+for i in range(len(vector4)-1, -1, -1):
+    print(i, " - ", vector4[i])
+
+# esto provoca una excepción por fuera de rango
+# for i in range(len(vector4)+1):
+#    print(i, "-", vector4[i])
+
+# Concatenando el contenido de dos listas
+vector3 = vector3 + vector6
+print(vector3)
+
+# equivalente a:
+# vector3.extend(vector6)
+# print(vector3)
 
 # Clear limpia todo el contenido de la lista
 vector3.clear()
@@ -218,6 +204,18 @@ print(alumnos)
 lista1 = ["Ana", "Pedro", "María"]
 lista1.reverse()
 print(lista1)
+
+# de esta forma tan original llenamos una lista con 5 números aleatorios entre el 1 y el 6
+aleatorios = [random.randint(1,6) for _ in range(5)]
+print(aleatorios)
+
+# o los 10 primeros números naturales
+secuencia = [i for i in range(1,11)]
+print(secuencia)
+
+# o todos los pares entre el 2 y el 100
+pares = [i for i in range(2,101,2)]
+print(pares)
 
 # Cuidado con las listas. Al asignar no se hace una copia diferente
 listaOriginal = [1,2,3]
