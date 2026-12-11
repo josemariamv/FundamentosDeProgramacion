@@ -55,12 +55,33 @@ print(elemento)
 # Elimina el elemento del argumento si existe
 vector3.remove("María Dolores")
 print(vector3)
+
 # Elimina el elemento si existe. No es posicion.
 # Al usar remove si hay mas de un elemento solo elimina el primero
 vector3.remove(5)
 print(vector3)
 # Esto provoca una excepción porque el elemento no existe
 #vector3.remove("Paquita la del barrio")
+
+# Otra forma de comprobar si un elemento está o no en la lista
+# No obtenemos directamente la posicion (podemos preguntar después)
+# pero tampoco provoca excepciones si no está
+if 7 in vector10:
+    print("Está en la lista")
+
+if 33 not in vector10:
+    print("No está en la lista")
+
+# Devuelve cuantas veces aparece el elelento del argumento
+print(vector10.count(1))
+print(vector10.count(3))
+
+# devuelve la posición en la que se encuentra el elemento del argumento
+# si hay mas de uno devuelve la posición del primero
+vector10 = [6, 7, 1, 4, 2, 4, 5, 6, 1, 1, 2, 8]
+print(vector10.index(1))
+# Si no está en la lista da error
+# print(vector10.index(3))
 
 # recorriendo listas.
 #Sin obtener la posición
@@ -120,26 +141,6 @@ print(vector9)
 # Esto da error porque no puede ordenar números y strings
 # vector4.sort()
 # print(vector4)
-
-# devuelve la posición en la que se encuentra el elemento del argumento
-# si hay mas de uno devuelve la posición del primero
-vector10 = [6, 7, 1, 4, 2, 4, 5, 6, 1, 1, 2, 8]
-print(vector10.index(1))
-# Si no está en la lista da error
-# print(vector10.index(3))
-
-# Otra forma de comprobar si un elemento está o no en la lista
-# No obtenemos directamente la posicion (podemos preguntar después)
-# pero tampoco provoca excepciones si no está
-if 7 in vector10:
-    print("Está en la lista")
-
-if 33 not in vector10:
-    print("No está en la lista")
-
-# Devuelve cuantas veces aparece el elelento del argumento
-print(vector10.count(1))
-print(vector10.count(3))
 
 # convierte una cadena en una lista. Cada caracter es un elemento
 cadenaConvertida = list("Hola mundo")
